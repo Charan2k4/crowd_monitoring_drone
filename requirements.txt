@@ -1,0 +1,18 @@
+# PyTorch with CUDA 12.1 Wheels (PyTorch official index required to prevent PyPI CPU-only override)
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch==2.5.1+cu121
+torchvision==0.20.1+cu121
+
+# Deep Learning, Computer Vision & Tracking
+ultralytics>=8.3.0
+opencv-python>=4.8.0
+scipy>=1.10.0
+lap>=0.5.12
+
+# Video Container and Decoding Utilities
+imageio-ffmpeg>=0.4.9
+
+# Streamlit Dashboard and Interactive Analytics
+streamlit>=1.35.0
+pandas>=2.0.0
+numpy>=1.24.0,<2.0.0

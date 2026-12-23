@@ -1,0 +1,14 @@
+# Drone-Optimized ByteTrack Configuration
+# Specifically tuned for aerial/drone surveillance:
+# - Accommodates small bounding boxes (distant people)
+# - Handles inter-frame camera motion and drone drift
+# - Maintains track continuity across sampled video frames (0.2s - 0.5s sampling)
+
+tracker_type: bytetrack
+track_high_thresh: 0.35      # First association round threshold (captures lower-contrast aerial people)
+track_low_thresh: 0.10       # Second association round threshold (recovers partially occluded people)
+new_track_thresh: 0.45       # Threshold for spawning new tracks (prevents 1-frame background noise from becoming tracks)
+track_buffer: 60             # Number of frames to keep lost tracks alive before termination (buffers through occlusions)
+match_thresh: 0.70           # IoU matching threshold (0.70 instead of 0.80 accommodates aerial scale and drift)
+fuse_score: True             # Fuses detection score into cost matrix
+

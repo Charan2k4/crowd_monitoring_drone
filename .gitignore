@@ -1,0 +1,19 @@
+﻿# Virtual environments & Python cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Large video files (>100 MB) and generated runtime outputs
+videos/
+outputs/
+reports/*.json
+reports/*.csv
+
+# OS / IDE clutter
+.vscode/
+.DS_Store
+Thumbs.db
